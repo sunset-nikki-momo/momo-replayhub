@@ -1,0 +1,17 @@
+{
+    "version":  "26.08.16",
+    "sha256":  "46E0C8AE5F22CC2B77B4CBB352FB19C0FE9096E25774A58C6439B1B0459F3043",
+    "notes":  "",
+    "parts":  [
+                  {
+                      "name":  "InfinityNikkiReplayLab.exe.part1",
+                      "size":  74275917,
+                      "sha256":  "46E0C8AE5F22CC2B77B4CBB352FB19C0FE9096E25774A58C6439B1B0459F3043",
+                      "urls":  [
+                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab.exe.part1",
+                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab.exe.part1",
+                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab.exe.part1"
+                               ]
+                  }
+              ]
+}
