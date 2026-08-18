@@ -6,7 +6,7 @@
                   "en":  "English release note test：\n1. test updatetest update test update test update test update;\n 2. test updatetest update;\n3. test updatetest updatetest updatetest updatetest updatetest updatetest updatetest update;\n4. test update",
                   "zh-CN":  "测试更新说明：\n1. 测试更新说明测试更新说明;\n2. 测试更新说明测试更新说明测试更新说明;\n3. 测试更新说明测试更新说明测试更新说明测试更新说明"
               },
-    "force":  false,
+    "force":  true,
     "parts":  [
                   {
                       "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part1",
