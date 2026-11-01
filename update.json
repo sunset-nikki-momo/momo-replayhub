@@ -1,102 +1,142 @@
 {
-    "schemaVersion":  1,
-    "version":  "26.08.10",
-    "sha256":  "4D5EAAA0E7D6180CF0D1235B15D3859880D5E2225460A90C7204E140AA0FA6FE",
-    "notes":  {
-                  "en":  "github渠道：\n1. test updatetest update test update test update test update;\n 2. test updatetest update;\n3. test updatetest updatetest updatetest updatetest updatetest updatetest updatetest update;\n4. test update",
-                  "zh-CN":  "github渠道：\n1. 测试更新说明测试更新说明;\n2. 测试更新说明测试更新说明测试更新说明;\n3. 测试更新说明测试更新说明测试更新说明测试更新说明"
-              },
-    "force":  true,
-    "parts":  [
-                  {
-                      "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part1",
-                      "size":  8388608,
-                      "sha256":  "C1124B538DDA2D4482120A21149D4D94886FF377916BC74A02A07D3204BF0DB6",
-                      "urls":  [
-                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part1",
-                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part1",
-                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part1"
-                               ]
-                  },
-                  {
-                      "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part2",
-                      "size":  8388608,
-                      "sha256":  "9B745DBB2E7ECEAD9D7FE6778979687DEE946908FA9FC7AAE0501BD9A76C5702",
-                      "urls":  [
-                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part2",
-                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part2",
-                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part2"
-                               ]
-                  },
-                  {
-                      "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part3",
-                      "size":  8388608,
-                      "sha256":  "2A78715F30E44ABE08B62E2863A755809CFAE7751733F0142A36393CA65A798B",
-                      "urls":  [
-                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part3",
-                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part3",
-                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part3"
-                               ]
-                  },
-                  {
-                      "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part4",
-                      "size":  8388608,
-                      "sha256":  "85204DA659870863670C3C5489A8220FEFC9D43329F98F7ACFCA198DFBB468F4",
-                      "urls":  [
-                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part4",
-                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part4",
-                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part4"
-                               ]
-                  },
-                  {
-                      "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part5",
-                      "size":  8388608,
-                      "sha256":  "A71879CA6B946EFD43B213222D4B14EC5FF010451A6FC730D320EBA611854A77",
-                      "urls":  [
-                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part5",
-                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part5",
-                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part5"
-                               ]
-                  },
-                  {
-                      "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part6",
-                      "size":  8388608,
-                      "sha256":  "2D72EBA66FD44495384C018CC9089FFA8BA66BF5E3DC51E7E364DA03DE8937BC",
-                      "urls":  [
-                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part6",
-                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part6",
-                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part6"
-                               ]
-                  },
-                  {
-                      "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part7",
-                      "size":  8388608,
-                      "sha256":  "5038C02B958005004298340177E2CE87C7F41A583806A17E28B6E70DCE0183EE",
-                      "urls":  [
-                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part7",
-                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part7",
-                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part7"
-                               ]
-                  },
-                  {
-                      "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part8",
-                      "size":  8388608,
-                      "sha256":  "E49F4952902D8A65C9DBEEC950144A0A2B136C36AD75E347D864784D634E44DE",
-                      "urls":  [
-                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part8",
-                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part8",
-                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part8"
-                               ]
-                  },
-                  {
-                      "name":  "InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part9",
-                      "size":  7419469,
-                      "sha256":  "D8AEEB1321928702E54BED78501676CDE280350B151C83F29CD5EDF099CF2F2C",
-                      "urls":  [
-                                   "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part9",
-                                   "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part9",
-                                   "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.08.19-4D5EAAA0E7D6.exe.part9"
-                               ]
-                  }
-              ]
+  "schemaVersion": 1,
+  "version": "26.11.01",
+  "sha256": "88DDFBD0A9E2F82E786E8363A24C45DC2FF9A0A570ECEFF5FE36E8EADC855051",
+  "notes": {
+    "en": "Update test",
+    "zh-CN": "更新测试"
+  },
+  "force": false,
+  "parts": [
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part1",
+      "size": 8388608,
+      "sha256": "2691C8080ABD47EE350298082104E0C1B4E68DA4CF780EC04DD2EA7FF8B1714C",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part1",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part1",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part1"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part2",
+      "size": 8388608,
+      "sha256": "6FE756F8FAC1BB507D45B1062F76059B4916F26598544D1F6A0256FA8BBDE044",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part2",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part2",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part2"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part3",
+      "size": 8388608,
+      "sha256": "F3A1917E5AE755776775EF709D08F6CE00D54E538A36B49957DB509B231F756A",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part3",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part3",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part3"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part4",
+      "size": 8388608,
+      "sha256": "2837C78235B5386EEBFA97295DE87E8F3D18581776A4C1EE19EF4EAA8B61CEE2",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part4",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part4",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part4"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part5",
+      "size": 8388608,
+      "sha256": "99AE1C17BC3CCDF5B26060B6C6EDE0899B14DE007B7B650FE0212B01E4A9E4BA",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part5",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part5",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part5"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part6",
+      "size": 8388608,
+      "sha256": "6CC02189610E7DD366F26B0255F5B8053E1616D8CA2E68E73A058339C22CD935",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part6",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part6",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part6"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part7",
+      "size": 8388608,
+      "sha256": "1031F25743432BEB28CCB2A7DFAA4D61EE2B47626B64E89A002EA964AA8026FC",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part7",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part7",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part7"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part8",
+      "size": 8388608,
+      "sha256": "CD93FE655A1663AEF61A84CCCD09275EF657A67444D17B134B34BBF844D1EF9C",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part8",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part8",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part8"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part9",
+      "size": 8388608,
+      "sha256": "F671792EB3681DF42D8168E17080D51D5811923B535E02D5A40C087C63513EA4",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part9",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part9",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part9"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part10",
+      "size": 8388608,
+      "sha256": "BF05C10560BD89E95EC207679639652D371539A39F03377C1CE2C7418D00D148",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part10",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part10",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part10"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part11",
+      "size": 8388608,
+      "sha256": "558370C292AE699E806E6F34937F324665155120BD4AE5E949D1C0B121CBCD63",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part11",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part11",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part11"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part12",
+      "size": 8388608,
+      "sha256": "542A877FEC4F72DE9DB0F626067FBB02167CAF75AAEC432FE2C86431C83380DC",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part12",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part12",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part12"
+      ]
+    },
+    {
+      "name": "InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part13",
+      "size": 4790314,
+      "sha256": "6CA7924F6897C3462794933F8C1120FD17D83C9046EDB9E923BD9466A73CE198",
+      "urls": [
+        "https://gitee.com/wuyr_/momo-replayhub/raw/master/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part13",
+        "https://raw.githubusercontent.com/sunset-nikki-momo/momo-replayhub/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part13",
+        "https://ghfast.top/https://github.com/sunset-nikki-momo/momo-replayhub/raw/main/InfinityNikkiReplayLab-26.11.01-88DDFBD0A9E2.exe.part13"
+      ]
+    }
+  ]
 }
